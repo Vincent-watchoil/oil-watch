@@ -1,5 +1,5 @@
 {
- "as_of_utc": "2026-12-03T22:43:48Z",
+ "as_of_utc": "2026-12-03T22:48:50Z",
  "wti": {
   "price": 84.36,
   "time_utc": "2026-12-03T21:59:59Z",
@@ -12,7 +12,7 @@
  "brent": {
   "price": 90.15,
   "time_utc": "2026-12-03T21:59:27Z",
-  "prev_close": 92.66,
+  "prev_close": 90.27,
   "day_high": 93.02,
   "day_low": 90.03,
   "stale": true
