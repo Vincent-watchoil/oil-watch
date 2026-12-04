@@ -1,8 +1,8 @@
 {
- "as_of_utc": "2026-12-04T00:53:25Z",
+ "as_of_utc": "2026-12-04T00:58:26Z",
  "wti": {
-  "price": 84.33,
-  "time_utc": "2026-12-04T00:42:44Z",
+  "price": 84.35,
+  "time_utc": "2026-12-04T00:48:04Z",
   "prev_close": 84.36,
   "day_high": 84.58,
   "day_low": 84.32,
@@ -17,5 +17,5 @@
   "day_low": 90.15,
   "stale": false
  },
- "brent_wti": 5.85
+ "brent_wti": 5.83
 }
