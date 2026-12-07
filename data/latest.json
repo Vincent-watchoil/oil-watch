@@ -1,8 +1,8 @@
 {
- "as_of_utc": "2026-12-07T11:25:23Z",
+ "as_of_utc": "2026-12-07T11:30:25Z",
  "wti": {
-  "price": 83.58,
-  "time_utc": "2026-12-07T11:15:20Z",
+  "price": 83.64,
+  "time_utc": "2026-12-07T11:20:21Z",
   "prev_close": 83.15,
   "day_high": 84.86,
   "day_low": 82.83,
@@ -10,12 +10,12 @@
   "symbol": "CLF27.NYM"
  },
  "brent": {
-  "price": 92.26,
-  "time_utc": "2026-12-07T11:12:29Z",
+  "price": 92.36,
+  "time_utc": "2026-12-07T11:19:55Z",
   "prev_close": 91.63,
   "day_high": 93.48,
   "day_low": 91.21,
   "stale": false
  },
- "brent_wti": 8.68
+ "brent_wti": 8.72
 }
