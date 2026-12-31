@@ -1,11 +1,11 @@
 {
- "as_of_utc": "2026-12-31T15:25:18Z",
+ "as_of_utc": "2026-12-31T15:30:22Z",
  "brent": {
   "price": 89.88,
   "time_utc": "2026-12-31T15:04:43Z",
   "prev_close": 84.32,
   "day_high": null,
   "day_low": null,
-  "stale": false
+  "stale": true
  }
 }
